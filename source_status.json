@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 04:43",
+ "updated": "2026-12-01 04:47",
  "sources": {
   "內政部移民署": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "衛生福利部": {
    "ok": true,
-   "note": "20 則，相關 2"
+   "note": "20 則，相關 1"
   },
   "教育部": {
    "ok": true,
@@ -39,15 +39,15 @@
   },
   "官方/中央社索引 (site:gov.tw)": {
    "ok": true,
-   "note": "候選 259 則"
+   "note": "候選 183 則"
   },
   "官方/中央社索引 (site:cna.com.tw)": {
    "ok": true,
-   "note": "候選 111 則"
+   "note": "候選 116 則"
   },
   "官方/中央社索引 (site:gov.taipei)": {
    "ok": true,
-   "note": "候選 51 則"
+   "note": "候選 103 則"
   },
   "索引 ntpc.gov.tw": {
    "ok": true,
@@ -59,11 +59,11 @@
   },
   "索引 taichung.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 1"
   },
   "索引 tainan.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 1"
   },
   "索引 kcg.gov.tw": {
    "ok": true,
@@ -83,11 +83,11 @@
   },
   "索引 miaoli.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 chcg.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 nantou.gov.tw": {
    "ok": true,
@@ -99,7 +99,7 @@
   },
   "索引 chiayi.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 cyhg.gov.tw": {
    "ok": true,
@@ -111,7 +111,7 @@
   },
   "索引 e-land.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 hl.gov.tw": {
    "ok": true,
@@ -143,15 +143,15 @@
   },
   "索引 moi.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 4"
   },
   "_原文取不到發布日（未收錄）": {
    "ok": true,
-   "note": "47 則"
+   "note": "87 則"
   },
   "_原文無法讀取的網站（未收錄）": {
    "ok": false,
-   "note": "edu.chiayi.gov.tw 1則(SSLError); www.ndc.gov.tw 2則(HTTP 403); ppg.ly.gov.tw 1則(SSLError); www.judicial.gov.tw 1則(HTTP 404); findbiz.nat.gov.tw 1則(HTTP 403); www.cna.com.tw 1則(HTTP 404)"
+   "note": "web.cec.gov.tw 1則(ConnectTimeout); www.ndc.gov.tw 1則(HTTP 403); www.culture.taichung.gov.tw 1則(SSLError); www.tycg.gov.tw 1則(ReadTimeout); findbiz.nat.gov.tw 1則(HTTP 403)"
   }
  }
 }
