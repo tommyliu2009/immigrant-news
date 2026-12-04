@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 04:46",
+ "updated": "2026-12-05 04:49",
  "sources": {
   "內政部移民署": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "中央社-社會": {
    "ok": true,
-   "note": "20 則，相關 1"
+   "note": "20 則，相關 0"
   },
   "中央社-地方": {
    "ok": true,
@@ -39,15 +39,15 @@
   },
   "官方/中央社索引 (site:gov.tw)": {
    "ok": true,
-   "note": "候選 187 則"
+   "note": "候選 167 則"
   },
   "官方/中央社索引 (site:cna.com.tw)": {
    "ok": true,
-   "note": "候選 111 則"
+   "note": "候選 107 則"
   },
   "官方/中央社索引 (site:gov.taipei)": {
    "ok": true,
-   "note": "候選 68 則"
+   "note": "候選 116 則"
   },
   "索引 ntpc.gov.tw": {
    "ok": true,
@@ -59,11 +59,11 @@
   },
   "索引 taichung.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 tainan.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 kcg.gov.tw": {
    "ok": true,
@@ -71,7 +71,7 @@
   },
   "索引 klcg.gov.tw": {
    "ok": true,
-   "note": "相關 7"
+   "note": "相關 8"
   },
   "索引 hccg.gov.tw": {
    "ok": true,
@@ -83,11 +83,11 @@
   },
   "索引 miaoli.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 chcg.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 2"
   },
   "索引 nantou.gov.tw": {
    "ok": true,
@@ -95,7 +95,7 @@
   },
   "索引 yunlin.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 4"
   },
   "索引 chiayi.gov.tw": {
    "ok": true,
@@ -107,7 +107,7 @@
   },
   "索引 pthg.gov.tw": {
    "ok": true,
-   "note": "相關 8"
+   "note": "相關 5"
   },
   "索引 e-land.gov.tw": {
    "ok": true,
@@ -123,7 +123,7 @@
   },
   "索引 penghu.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 kinmen.gov.tw": {
    "ok": true,
@@ -143,15 +143,15 @@
   },
   "索引 moi.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "_原文取不到發布日（未收錄）": {
    "ok": true,
-   "note": "76 則"
+   "note": "88 則"
   },
   "_原文無法讀取的網站（未收錄）": {
    "ok": false,
-   "note": "www.economic.taichung.gov.tw 4則(SSLError); www.tycg.gov.tw 2則(ReadTimeout); www.gov.tw 1則(HTTP 403); www.gov.taipei 1則(HTTP 404)"
+   "note": "www.longjing.taichung.gov.tw 1則(SSLError); www.economic.taichung.gov.tw 2則(SSLError); www.finance.taichung.gov.tw 1則(SSLError); nco.taichung.gov.tw 1則(SSLError); www.cna.com.tw 2則(SSLError)"
   }
  }
 }
