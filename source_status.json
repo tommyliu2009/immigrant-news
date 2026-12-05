@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 04:49",
+ "updated": "2026-12-06 04:46",
  "sources": {
   "內政部移民署": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "中央社-政治": {
    "ok": true,
-   "note": "20 則，相關 0"
+   "note": "20 則，相關 1"
   },
   "中央社-社會": {
    "ok": true,
@@ -31,23 +31,23 @@
   },
   "中央社-國際": {
    "ok": true,
-   "note": "20 則，相關 0"
+   "note": "20 則，相關 2"
   },
   "中央社-生活": {
    "ok": true,
-   "note": "20 則，相關 0"
+   "note": "20 則，相關 1"
   },
   "官方/中央社索引 (site:gov.tw)": {
    "ok": true,
-   "note": "候選 167 則"
+   "note": "候選 210 則"
   },
   "官方/中央社索引 (site:cna.com.tw)": {
    "ok": true,
-   "note": "候選 107 則"
+   "note": "候選 118 則"
   },
   "官方/中央社索引 (site:gov.taipei)": {
    "ok": true,
-   "note": "候選 116 則"
+   "note": "候選 123 則"
   },
   "索引 ntpc.gov.tw": {
    "ok": true,
@@ -55,19 +55,19 @@
   },
   "索引 tycg.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 taichung.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 2"
   },
   "索引 tainan.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 2"
   },
   "索引 kcg.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 klcg.gov.tw": {
    "ok": true,
@@ -87,7 +87,7 @@
   },
   "索引 chcg.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 1"
   },
   "索引 nantou.gov.tw": {
    "ok": true,
@@ -95,7 +95,7 @@
   },
   "索引 yunlin.gov.tw": {
    "ok": true,
-   "note": "相關 4"
+   "note": "相關 1"
   },
   "索引 chiayi.gov.tw": {
    "ok": true,
@@ -107,7 +107,7 @@
   },
   "索引 pthg.gov.tw": {
    "ok": true,
-   "note": "相關 5"
+   "note": "相關 3"
   },
   "索引 e-land.gov.tw": {
    "ok": true,
@@ -115,7 +115,7 @@
   },
   "索引 hl.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 taitung.gov.tw": {
    "ok": true,
@@ -143,15 +143,15 @@
   },
   "索引 moi.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "_原文取不到發布日（未收錄）": {
    "ok": true,
-   "note": "88 則"
+   "note": "99 則"
   },
   "_原文無法讀取的網站（未收錄）": {
    "ok": false,
-   "note": "www.longjing.taichung.gov.tw 1則(SSLError); www.economic.taichung.gov.tw 2則(SSLError); www.finance.taichung.gov.tw 1則(SSLError); nco.taichung.gov.tw 1則(SSLError); www.cna.com.tw 2則(SSLError)"
+   "note": "www.longjing.taichung.gov.tw 1則(SSLError); www.finance.taichung.gov.tw 1則(SSLError); nco.taichung.gov.tw 1則(SSLError); www.tycg.gov.tw 1則(ReadTimeout); its.taiwanjobs.gov.tw 1則(HTTP 504)"
   }
  }
 }
