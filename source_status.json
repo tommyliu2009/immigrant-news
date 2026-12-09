@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 04:47",
+ "updated": "2026-12-10 04:46",
  "sources": {
   "內政部移民署": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "行政院": {
    "ok": true,
-   "note": "100 則，相關 6"
+   "note": "100 則，相關 7"
   },
   "衛生福利部": {
    "ok": true,
@@ -39,15 +39,15 @@
   },
   "官方/中央社索引 (site:gov.tw)": {
    "ok": true,
-   "note": "候選 221 則"
+   "note": "候選 237 則"
   },
   "官方/中央社索引 (site:cna.com.tw)": {
    "ok": true,
-   "note": "候選 123 則"
+   "note": "候選 149 則"
   },
   "官方/中央社索引 (site:gov.taipei)": {
    "ok": true,
-   "note": "候選 107 則"
+   "note": "候選 108 則"
   },
   "索引 ntpc.gov.tw": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "索引 tycg.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 taichung.gov.tw": {
    "ok": true,
@@ -63,7 +63,7 @@
   },
   "索引 tainan.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 kcg.gov.tw": {
    "ok": true,
@@ -79,7 +79,7 @@
   },
   "索引 hsinchu.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 miaoli.gov.tw": {
    "ok": true,
@@ -87,7 +87,7 @@
   },
   "索引 chcg.gov.tw": {
    "ok": true,
-   "note": "相關 3"
+   "note": "相關 1"
   },
   "索引 nantou.gov.tw": {
    "ok": true,
@@ -119,11 +119,11 @@
   },
   "索引 taitung.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 penghu.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 kinmen.gov.tw": {
    "ok": true,
@@ -135,7 +135,7 @@
   },
   "索引 mol.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 ocac.gov.tw": {
    "ok": true,
@@ -147,11 +147,11 @@
   },
   "_原文取不到發布日（未收錄）": {
    "ok": true,
-   "note": "115 則"
+   "note": "109 則"
   },
   "_原文無法讀取的網站（未收錄）": {
    "ok": false,
-   "note": "findbiz.nat.gov.tw 1則(HTTP 403); www.dvc.taichung.gov.tw 1則(SSLError); www.ndc.gov.tw 2則(HTTP 403); www.npm.gov.tw 1則(HTTP 403); lis.ly.gov.tw 1則(SSLError); www.cna.com.tw 1則(HTTP 404); tam.gov.taipei 1則(HTTP 404)"
+   "note": "findbiz.nat.gov.tw 1則(HTTP 403); www.economic.taichung.gov.tw 1則(SSLError); www.rdec.taichung.gov.tw 1則(SSLError); www.ndc.gov.tw 2則(HTTP 403); www.dadu.taichung.gov.tw 1則(SSLError); www.npm.gov.tw 2則(HTTP 403); lis.ly.gov.tw 1則(SSLError); www.dvc.taichung.gov.tw 1則(SSLError); www.cna.com.tw 2則(ConnectTimeout)"
   }
  }
 }
