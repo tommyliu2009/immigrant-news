@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 04:45",
+ "updated": "2026-12-12 04:49",
  "sources": {
   "內政部移民署": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "中央社-政治": {
    "ok": true,
-   "note": "20 則，相關 1"
+   "note": "20 則，相關 0"
   },
   "中央社-社會": {
    "ok": true,
-   "note": "20 則，相關 0"
+   "note": "20 則，相關 1"
   },
   "中央社-地方": {
    "ok": true,
@@ -31,7 +31,7 @@
   },
   "中央社-國際": {
    "ok": true,
-   "note": "20 則，相關 1"
+   "note": "20 則，相關 0"
   },
   "中央社-生活": {
    "ok": true,
@@ -39,15 +39,15 @@
   },
   "官方/中央社索引 (site:gov.tw)": {
    "ok": true,
-   "note": "候選 243 則"
+   "note": "候選 234 則"
   },
   "官方/中央社索引 (site:cna.com.tw)": {
    "ok": true,
-   "note": "候選 140 則"
+   "note": "候選 138 則"
   },
   "官方/中央社索引 (site:gov.taipei)": {
    "ok": true,
-   "note": "候選 113 則"
+   "note": "候選 110 則"
   },
   "索引 ntpc.gov.tw": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "索引 tycg.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 1"
   },
   "索引 taichung.gov.tw": {
    "ok": true,
@@ -63,11 +63,11 @@
   },
   "索引 tainan.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 2"
   },
   "索引 kcg.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 2"
   },
   "索引 klcg.gov.tw": {
    "ok": true,
@@ -111,7 +111,7 @@
   },
   "索引 e-land.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 hl.gov.tw": {
    "ok": true,
@@ -135,7 +135,7 @@
   },
   "索引 mol.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 ocac.gov.tw": {
    "ok": true,
@@ -147,11 +147,11 @@
   },
   "_原文取不到發布日（未收錄）": {
    "ok": true,
-   "note": "110 則"
+   "note": "104 則"
   },
   "_原文無法讀取的網站（未收錄）": {
    "ok": false,
-   "note": "www.economic.taichung.gov.tw 1則(SSLError); www.rdec.taichung.gov.tw 1則(SSLError); www.dadu.taichung.gov.tw 1則(SSLError); www.ndc.gov.tw 2則(HTTP 403); www.npm.gov.tw 1則(HTTP 403); ivod.ly.gov.tw 1則(SSLError); www.cna.com.tw 1則(HTTP 404); ktec.kcg.gov.tw 1則(SSLError)"
+   "note": "www.rdec.taichung.gov.tw 1則(SSLError); www.dadu.taichung.gov.tw 1則(SSLError); www.tourism.taichung.gov.tw 1則(SSLError); social.chiayi.gov.tw 1則(SSLError); www.ntuh.gov.tw 1則(SSLError)"
   }
  }
 }
