@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 04:49",
+ "updated": "2026-12-13 04:51",
  "sources": {
   "內政部移民署": {
    "ok": true,
@@ -27,27 +27,27 @@
   },
   "中央社-地方": {
    "ok": true,
-   "note": "20 則，相關 0"
+   "note": "20 則，相關 1"
   },
   "中央社-國際": {
    "ok": true,
-   "note": "20 則，相關 0"
+   "note": "20 則，相關 1"
   },
   "中央社-生活": {
    "ok": true,
-   "note": "20 則，相關 0"
+   "note": "20 則，相關 1"
   },
   "官方/中央社索引 (site:gov.tw)": {
    "ok": true,
-   "note": "候選 234 則"
+   "note": "候選 209 則"
   },
   "官方/中央社索引 (site:cna.com.tw)": {
    "ok": true,
-   "note": "候選 138 則"
+   "note": "候選 127 則"
   },
   "官方/中央社索引 (site:gov.taipei)": {
    "ok": true,
-   "note": "候選 110 則"
+   "note": "候選 106 則"
   },
   "索引 ntpc.gov.tw": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "索引 tycg.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 taichung.gov.tw": {
    "ok": true,
@@ -71,7 +71,7 @@
   },
   "索引 klcg.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 1"
   },
   "索引 hccg.gov.tw": {
    "ok": true,
@@ -95,7 +95,7 @@
   },
   "索引 yunlin.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 chiayi.gov.tw": {
    "ok": true,
@@ -135,7 +135,7 @@
   },
   "索引 mol.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 ocac.gov.tw": {
    "ok": true,
@@ -147,11 +147,11 @@
   },
   "_原文取不到發布日（未收錄）": {
    "ok": true,
-   "note": "104 則"
+   "note": "107 則"
   },
   "_原文無法讀取的網站（未收錄）": {
    "ok": false,
-   "note": "www.rdec.taichung.gov.tw 1則(SSLError); www.dadu.taichung.gov.tw 1則(SSLError); www.tourism.taichung.gov.tw 1則(SSLError); social.chiayi.gov.tw 1則(SSLError); www.ntuh.gov.tw 1則(SSLError)"
+   "note": "www.taichung.gov.tw 1則(ReadTimeout); www.tourism.taichung.gov.tw 1則(SSLError); lis.ly.gov.tw 1則(SSLError); www.gov.taipei 1則(HTTP 404)"
   }
  }
 }
