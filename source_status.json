@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 04:56",
+ "updated": "2026-12-22 04:53",
  "sources": {
   "內政部移民署": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "中央社-社會": {
    "ok": true,
-   "note": "20 則，相關 0"
+   "note": "20 則，相關 2"
   },
   "中央社-地方": {
    "ok": true,
@@ -31,35 +31,31 @@
   },
   "中央社-國際": {
    "ok": true,
-   "note": "20 則，相關 1"
+   "note": "20 則，相關 0"
   },
   "中央社-生活": {
    "ok": true,
-   "note": "20 則，相關 4"
-  },
-  "Google News site:gov.tw 新住民": {
-   "ok": false,
-   "note": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q="
+   "note": "20 則，相關 2"
   },
   "官方/中央社索引 (site:gov.tw)": {
-   "ok": true,
-   "note": "候選 258 則"
+   "ok": false,
+   "note": "候選 0 則"
   },
   "官方/中央社索引 (site:cna.com.tw)": {
-   "ok": true,
-   "note": "候選 139 則"
+   "ok": false,
+   "note": "候選 0 則"
   },
   "官方/中央社索引 (site:gov.taipei)": {
-   "ok": true,
-   "note": "候選 124 則"
+   "ok": false,
+   "note": "候選 0 則"
   },
   "索引 ntpc.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 tycg.gov.tw": {
    "ok": true,
-   "note": "相關 4"
+   "note": "相關 0"
   },
   "索引 taichung.gov.tw": {
    "ok": true,
@@ -67,7 +63,7 @@
   },
   "索引 tainan.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 kcg.gov.tw": {
    "ok": true,
@@ -75,7 +71,7 @@
   },
   "索引 klcg.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 0"
   },
   "索引 hccg.gov.tw": {
    "ok": true,
@@ -83,15 +79,15 @@
   },
   "索引 hsinchu.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 miaoli.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 chcg.gov.tw": {
    "ok": true,
-   "note": "相關 3"
+   "note": "相關 0"
   },
   "索引 nantou.gov.tw": {
    "ok": true,
@@ -107,11 +103,11 @@
   },
   "索引 cyhg.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 pthg.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 e-land.gov.tw": {
    "ok": true,
@@ -119,7 +115,7 @@
   },
   "索引 hl.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 taitung.gov.tw": {
    "ok": true,
@@ -127,7 +123,7 @@
   },
   "索引 penghu.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 kinmen.gov.tw": {
    "ok": true,
@@ -139,7 +135,7 @@
   },
   "索引 mol.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 ocac.gov.tw": {
    "ok": true,
@@ -147,15 +143,15 @@
   },
   "索引 moi.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 0"
   },
   "_原文取不到發布日（未收錄）": {
    "ok": true,
-   "note": "60 則"
+   "note": "0 則"
   },
   "_原文無法讀取的網站（未收錄）": {
-   "ok": false,
-   "note": "www.cwa.gov.tw 1則(HTTP 404); www.hccg.gov.tw 3則(HTTP 503)"
+   "ok": true,
+   "note": ""
   }
  }
 }
